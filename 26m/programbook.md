@@ -42,7 +42,7 @@ This year, MRI Together becomes a collaborative hackathon. The goal is to bring 
 
 ## Live stream
 
-The streaming of the sessions will happen [here]().
+The streaming of the sessions will happen [here](https://m.twitch.tv/mritogetherthon).
 
 The link will be added as soon as it is available.
 
