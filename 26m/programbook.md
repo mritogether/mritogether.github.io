@@ -117,16 +117,12 @@ The link will be added as soon as it is available.
 
 <section class="day-block">
 <div class="day-head"><span class="day">Day 5</span><span class="date">4 December</span><span class="topic">Pipeline Assembly</span></div>
-<div class="single"><div class="item talk"><div class="item-head"><span class="type">Talk</span><span class="t-utc" data-start="2026-12-04T09:00:00Z" data-end="2026-12-04T09:10:00Z">09:00–09:10 UTC</span><span class="t-local"></span></div><div class="item-body">Full Placenta MRI pipeline: integrating sequence programming, simulation, reconstruction, and analysis<span class="speaker">Jo Hajnal — King's College London, London, UK</span></div></div></div>
-<div class="cycles">
-<div class="cycle"><div class="cycle-title">Cycle 1</div>
-<div class="item handson"><div class="item-head"><span class="type">Hands-on</span><span class="t-utc" data-start="2026-12-04T09:10:00Z" data-end="2026-12-04T13:10:00Z">09:10–13:10 UTC</span><span class="t-local"></span></div><div class="item-body">Pipeline assembly: the teams' stages joined into the full placenta MRI pipeline</div></div>
-</div>
-<div class="cycle"><div class="cycle-title">Cycle 2</div>
+<div class="single">
+<div class="item handson"><div class="item-head"><span class="type">Hands-on</span><span class="t-utc" data-start="2026-12-04T09:00:00Z" data-end="2026-12-04T13:00:00Z">09:00–13:00 UTC</span><span class="t-local"></span></div><div class="item-body">Pipeline assembly: the teams' stages joined into the full placenta MRI pipeline</div></div>
+<div class="item talk"><div class="item-head"><span class="type">Talk</span><span class="t-utc" data-start="2026-12-04T13:00:00Z" data-end="2026-12-04T13:10:00Z">13:00–13:10 UTC</span><span class="t-local"></span></div><div class="item-body">Full Placenta MRI pipeline: integrating sequence programming, simulation, reconstruction, and analysis<span class="speaker">Jo Hajnal — King's College London, London, UK</span></div></div>
 <div class="item handson"><div class="item-head"><span class="type">Hands-on</span><span class="t-utc" data-start="2026-12-04T15:00:00Z" data-end="2026-12-04T19:00:00Z">15:00–19:00 UTC</span><span class="t-local"></span></div><div class="item-body">Pipeline assembly: the teams' stages joined into the full placenta MRI pipeline</div></div>
+<div class="item closing"><div class="item-head"><span class="type">Closing</span><span class="t-utc" data-start="2026-12-04T20:00:00Z" data-end="2026-12-04T20:30:00Z">20:00–20:30 UTC</span><span class="t-local"></span></div><div class="item-body">Closing remarks and prize announcements</div></div>
 </div>
-</div>
-<div class="single"><div class="item closing"><div class="item-head"><span class="type">Closing</span><span class="t-utc" data-start="2026-12-04T20:00:00Z" data-end="2026-12-04T20:30:00Z">20:00–20:30 UTC</span><span class="t-local"></span></div><div class="item-body">Closing remarks and prize announcements</div></div></div>
 </section>
 
 <script>
